@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hossam Ashraf | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@600;800&display=swap');
+        
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .en-name { font-family: 'Poppins', sans-serif; font-weight: 800; }
+        .bg-dark { background-color: #0b1120; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .gradient-text { background: linear-gradient(90deg, #3b82f6, #10b981); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-dark text-white">
+
+    <nav class="fixed w-full z-50 glass p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-xl en-name tracking-wider text-blue-500">HOSSAM <span class="text-emerald-400">ASHRAF</span></div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-400 transition">الرئيسية</a>
+                <a href="#about" class="hover:text-blue-400 transition">من أنا</a>
+                <a href="#projects" class="hover:text-blue-400 transition">مشاريعي</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-40 pb-20 px-4 text-center">
+        <div class="container mx-auto">
+            <div class="relative inline-block mb-8">
+                <div class="w-40 h-40 rounded-3xl rotate-3 bg-gradient-to-br from-blue-500 to-emerald-500 p-1">
+                    <div class="bg-dark w-full h-full rounded-[22px] overflow-hidden flex items-center justify-center -rotate-3">
+                        <img id="profile-display" src="" class="hidden w-full h-full object-cover">
+                        <i id="upload-icon" class="fas fa-code text-4xl text-slate-700"></i>
+                    </div>
+                </div>
+                <label for="p-upload" class="absolute -bottom-2 -right-2 bg-white text-dark w-10 h-10 rounded-xl flex items-center justify-center cursor-pointer shadow-xl hover:scale-110 transition">
+                    <i class="fas fa-pen-nib text-sm"></i>
+                    <input type="file" id="p-upload" class="hidden" accept="image/*" onchange="updatePhoto(event)">
+                </label>
+            </div>
+            <h1 class="text-5xl md:text-7xl en-name mb-4 gradient-text leading-tight">Hossam Ashraf El-Masry</h1>
+            <p class="text-slate-400 text-lg">مبرمج واجهات أمامية | صانع حلول رقمية | 16 عاماً من الإبداع</p>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-slate-900/30">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold border-r-4 border-blue-500 pr-4">رحلتي في عالم البرمجة</h2>
+                        <p class="text-slate-300 leading-relaxed text-lg">
+                            مرحباً! أنا <span class="text-blue-400 font-bold">حسام أشرف</span>، مبرمج مصري شاب أبلغ من العمر 16 عاماً. بدأت رحلتي مع الأكواد البرمجية منذ اشهر قليلة، حيث كان الفضول هو الدافع الأول لي لاكتشاف كيف تعمل المواقع والتطبيقات التي نستخدمها يومياً.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed text-lg">
+                            لم تكن البرمجة بالنسبة لي مجرد دراسة، بل كانت وسيلة لتحويل أفكاري الخيالية إلى واقع ملموس. في سن الـ 16، تمكنت من إتقان لغات بناء الويب الأساسية وأسعى دائماً لتطوير مهاراتي في تقنيات حديثة مثل React و Node.js.
+                        </p>
+                    </div>
+                    <div class="glass p-8 rounded-3xl space-y-4">
+                        <h3 class="text-xl font-bold text-emerald-400 mb-4">لماذا أنا؟</h3>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-bolt text-yellow-500 mt-1"></i>
+                            <p class="text-sm text-slate-400"><span class="text-white block font-bold">التعلم السريع:</span> أواكب التطورات البرمجية اليومية وأتعلم التقنيات الجديدة في وقت قياسي.</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-eye text-blue-500 mt-1"></i>
+                            <p class="text-sm text-slate-400"><span class="text-white block font-bold">الدقة في التفاصيل:</span> أهتم بكل بكسل في التصميم لضمان تجربة مستخدم مثالية.</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-rocket text-emerald-500 mt-1"></i>
+                            <p class="text-sm text-slate-400"><span class="text-white block font-bold">الطموح:</span> هدفي هو بناء مشاريع تخدم المجتمع وتسهل حياة الناس الرقمية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">أبرز المشاريع</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <div class="glass rounded-3xl overflow-hidden group">
+                    <div class="aspect-video bg-black relative">
+                        <iframe class="w-full h-full opacity-80 group-hover:opacity-100 transition" src="https://www.youtube.com/embed/SqcY0GlETPk" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold en-name text-blue-400 mb-2">E-Commerce Platform</h3>
+                        <p class="text-slate-400 text-sm mb-6 leading-relaxed">مشروع سوق إلكتروني متكامل صممته باستخدام تقنيات الويب الحديثة، يتميز بلوحة تحكم ذكية وإدارة كاملة للمنتجات والمبيعات.</p>
+                        <div class="flex gap-4">
+                            <a href="#" class="bg-blue-600/20 text-blue-400 px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-600 hover:text-white transition">معاينة الموقع</a>
+                            <a href="#" class="bg-slate-800 text-slate-400 px-4 py-2 rounded-lg text-xs font-bold">فيديو توضيحي</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl overflow-hidden group">
+                    <div class="aspect-video bg-slate-800 flex items-center justify-center">
+                        <i class="fas fa-project-diagram text-5xl text-slate-700"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold en-name text-emerald-400 mb-2">Smart Dashboard</h3>
+                        <p class="text-slate-400 text-sm mb-6 leading-relaxed">نظام تحليل بيانات بسيط للمتاجر يعرض الإحصائيات بشكل رسومي جذاب ويسهل اتخاذ القرارات للبائعين.</p>
+                        <button class="w-full border border-slate-700 py-2 rounded-lg text-xs font-bold hover:bg-slate-700 transition">قريباً..</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-slate-900">
+        <p class="text-slate-600 text-sm">Made with by <span class="en-name text-slate-400"> ❤️Hossam Ashraf </span></p>
+    </footer>
+
+    <script>
+        function updatePhoto(event) {
+            const display = document.getElementById('profile-display');
+            const icon = document.getElementById('upload-icon');
+            display.src = URL.createObjectURL(event.target.files[0]);
+            display.classList.remove('hidden');
+            icon.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
